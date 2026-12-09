@@ -391,10 +391,12 @@ inherent header courtyard overlaps (three rows on a 2.54 mm grid), 0 unconnected
 4. **Remove the 3 duplicated vias** (GND at 11.5, 35.2; I_SENSE and V_SENSE near
    32, 16–18) and decide on the courtyard errors — shrink the courtyards or add
    DRC exclusions so a real error cannot hide among them.
-5. **Regenerate `production/`** — it dates from 2026-09-20, before the last
+5. **Add the OSHWA certification mark** (logo and UID, once certified) and a
+   board version to the silkscreen, so the board itself points to its open design.
+6. **Regenerate `production/`** — it dates from 2026-09-20, before the last
    board edit. Then check that H1–H4 and J9 are gone from `bom.csv` and
    `positions.csv`.
-6. **Re-verify JLCPCB stock** (§4).
+7. **Re-verify JLCPCB stock** (§4).
 
 Re-run the checks with `kicad-cli sch erc usbservocontroller.kicad_sch` and
 `kicad-cli pcb drc --schematic-parity usbservocontroller.kicad_pcb`.
@@ -403,7 +405,24 @@ Re-run the checks with `kicad-cli sch erc usbservocontroller.kicad_sch` and
 
 ## License
 
-[MIT](LICENSE) — hardware design files, firmware and host tools.
+Open hardware: every part of the project is under an open licence.
+
+| Part | Licence | Files |
+|---|---|---|
+| Hardware design | [CERN-OHL-P-2.0](LICENSE-HARDWARE) (permissive) | `PCB/` — KiCad schematic, PCB, footprints, schematic PDF |
+| Firmware and host tools | [MIT](LICENSE) | `embedded-ch32/` (except the WCH files below), `tools/` |
+| Documentation | [CC-BY-4.0](LICENSE-DOCS) | `README.md`, `USER.md`, `tools/README.md` |
+
+The hardware may be built, modified and sold, including commercially, without
+publishing changes; keep the licence notice and the attribution.
+
+> Copyright uCANDevices 2026. This source describes Open Hardware and is licensed
+> under the CERN-OHL-P v2. You may redistribute and modify this documentation and
+> make products using it under the terms of the CERN-OHL-P v2
+> (https://cern.ch/cern-ohl). This documentation is distributed WITHOUT ANY EXPRESS
+> OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND
+> FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-P v2 for applicable
+> conditions.
 
 Files carrying a WCH (Nanjing Qinheng Microelectronics) copyright header — the
 `ch32v20x` HAL, USB library, startup code and the WCH-derived files in
