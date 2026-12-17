@@ -4,6 +4,8 @@
 [![Product page](https://img.shields.io/badge/docs-ucandevices.github.io-1f6feb)](https://ucandevices.github.io/servo.html)
 [![ucandevices/UsbServoController MCP server](https://glama.ai/mcp/servers/ucandevices/UsbServoController/badges/score.svg)](https://glama.ai/mcp/servers/ucandevices/UsbServoController)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ucandevices-usbservocontroller-f6af4f9d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ucandevices-usbservocontroller-f6af4f9d)
+
 > **12-channel USB-C servo controller, Pololu Maestro compatible, with an MCP server so AI agents (Claude, etc.) can drive servos. $18 on [Tindie](https://www.tindie.com/products/lll7/usb-servo-controller-12-channels-usb-c/) · [product page](https://ucandevices.github.io/servo.html).**
 
 <p align="center">
